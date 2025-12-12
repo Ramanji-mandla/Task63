@@ -1,0 +1,8 @@
+<sly data-sly-use.imageCard="com.task63.core.models.ImageCardModel" /> 
+<div class="cmp-image-card" data-cmp-data-layer="${imageCard.data.json}"> 
+    <figure> 
+        <img src="${imageCard.fileReference}" alt="${imageCard.alt}" class="cmp-image-card__image" /> 
+        <div class="cmp-image-card__caption"> 
+            ${imageCard.caption} </div> 
+     </figure>
+ </div>

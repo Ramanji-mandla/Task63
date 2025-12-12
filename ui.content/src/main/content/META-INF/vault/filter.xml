@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/task63" mode="merge"/>
+    <filter root="/content/task63" mode="merge"/>
+    <filter root="/content/dam/task63" mode="merge">
+        <exclude pattern="/content/dam/task63(/.*)?"/>
+        <include pattern="/content/dam/task63/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/task63/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/task63" mode="merge"/>
+</workspaceFilter>
